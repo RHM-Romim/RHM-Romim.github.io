@@ -18,7 +18,7 @@ export const socials = z.array(socialSchema).parse([
   {
     label: "resume",
     url: "/resume/",
-    tooltip: "View / Print CV",
+    tooltip: "View / Download CV",
     icon: "download",
     external: false,
   },

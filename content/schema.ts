@@ -31,10 +31,14 @@ export const profileSchema = z.object({
   portrait: z.string().optional(),
   availability: z.string().optional(),
   location: z.string(),
+  fullLocation: z.string().optional(),
   timeZone: z.string(), // IANA, e.g. "Asia/Dhaka"
   locationNote: z.string().optional(),
   tldr: z.string(),
+  cvSummary: z.string().optional(),
   email: z.string().email(),
+  phone: z.string().optional(),
+  cvPdf: z.string().optional(),
 });
 
 export const socialSchema = z.object({
@@ -48,8 +52,10 @@ export const socialSchema = z.object({
 export const experienceSchema = z.object({
   company: z.string(),
   role: z.string(),
+  location: z.string().optional(),
   start: z.string(),
   end: z.string(),
+  cvPeriod: z.string().optional(),
   track: z.enum(tracks).default("engineering"),
   badge: badge.optional(),
   highlights: z.array(z.string()).default([]),
@@ -59,9 +65,11 @@ export const experienceSchema = z.object({
 export const educationSchema = z.object({
   institution: z.string(),
   degree: z.string(),
+  location: z.string().optional(),
   detail: z.string().optional(),
   start: z.string(),
   end: z.string(),
+  cvPeriod: z.string().optional(),
   badge: badge.optional(),
   evidence: z.array(evidenceSchema).default([]),
 });
@@ -82,8 +90,10 @@ export const projectSchema = z.object({
   period: z.string().optional(),
   track: z.enum(tracks).default("both"),
   tags: z.array(z.string()).default([]),
+  cvTags: z.array(z.string()).optional(),
   description: z.string(),
   highlights: z.array(z.string()).default([]),
+  cvHighlights: z.array(z.string()).optional(),
   evidence: z.array(evidenceSchema).default([]),
   badge,
 });

@@ -3,13 +3,18 @@ import { z } from "zod";
 
 // The flagship project you want to highlight.
 export const featuredProject = projectSchema.parse({
-  name: "Intelligent Network Traffic Monitoring & Threat Detection",
+  name: "Intelligent Network Traffic Monitoring and Threat Detection System",
   period: "2026",
   track: "both",
-  tags: ["Python", "XGBoost", "Suricata", "Network Security"],
+  tags: ["Python", "XGBoost", "Suricata", "Machine Learning", "Network Security"],
+  cvTags: ["Python", "XGBoost", "Machine Learning", "Network Security"],
   description:
     "Real-time intrusion detection system combining Suricata and XGBoost classification to detect anomalous network traffic in SME environments.",
   highlights: [],
+  cvHighlights: [
+    "Developed an intelligent intrusion detection system integrating Suricata and machine learning for network threat monitoring.",
+    "Applied XGBoost classification to analyze network traffic and detect suspicious activities in SME environments.",
+  ],
   evidence: [
     {
       src: "/evidence/demo-ids-dashboard.svg",
@@ -26,14 +31,4 @@ export const featuredProject = projectSchema.parse({
 });
 
 // Other projects. Add an object to add a project.
-export const moreProjects = z.array(projectSchema).parse([
-  {
-    name: "Heart Disease Diagnosis Support System",
-    period: "Academic Project",
-    track: "research",
-    tags: ["Python", "Scikit-learn", "Pandas"],
-    description:
-      "Predictive ML pipeline for heart disease risk classification from clinical patient data.",
-    badge: { letter: "H", color: "rose", logo: "/logos/heart-ml.svg" },
-  },
-]);
+export const moreProjects = z.array(projectSchema).parse([]);

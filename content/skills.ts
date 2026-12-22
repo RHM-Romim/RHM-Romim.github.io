@@ -3,13 +3,18 @@ import { z } from "zod";
 
 export const skills = z.array(skillGroupSchema).parse([
   {
-    category: "AI & ML",
+    category: "Programming",
+    track: "both",
+    items: ["Python", "C++", "SQL", "Bash"],
+  },
+  {
+    category: "AI & Machine Learning",
     track: "both",
     items: [
-      "Machine Learning",
       "Deep Learning",
       "Generative AI",
       "LLMs",
+      "Prompt Engineering",
       "Scikit-learn",
       "XGBoost",
       "NumPy",
@@ -17,13 +22,33 @@ export const skills = z.array(skillGroupSchema).parse([
     ],
   },
   {
-    category: "AI Automation",
+    category: "AI Automation & Workflows",
     track: "engineering",
-    items: ["AI Agents", "RAG", "Workflow Automation", "API Integration", "Prompt Pipelines"],
+    items: [
+      "AI Agents",
+      "Workflow Automation",
+      "API Integration",
+      "Retrieval-Augmented Generation (RAG)",
+      "Prompt Pipelines",
+      "Antigravity",
+      "Kilo Code",
+    ],
   },
   {
-    category: "Engineering",
-    track: "both",
-    items: ["Python", "C++", "SQL", "Bash", "FastAPI", "Docker", "Linux", "Git", "Suricata"],
+    category: "Tools & Platforms",
+    track: "engineering",
+    items: [
+      "Git",
+      "GitHub",
+      "Linux",
+      "Docker",
+      "FastAPI",
+      "Suricata",
+      "Jupyter Notebook",
+      "Google Colab",
+      "Canva",
+      "Meta Business Suite",
+      "YouTube Studio",
+    ],
   },
 ]);
